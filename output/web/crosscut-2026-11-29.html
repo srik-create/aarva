@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aarva — Crosscut · Sunday, 29 November 2026</title>
+<style>
+  :root {
+    --paper:     #f5efe0;  /* warm cream — has presence without competing */
+    --ink:       #0a0a0a;
+    --ink-mid:   #2a2a2a;
+    --ink-soft:  #4a4a4a;  /* one step lighter than mid; used for show-notes */
+    --muted:     #6b6b6b;
+    --rule:      #1a1a1a;
+    --rule-soft: #d8d2c4;  /* tinted rule colour to match the cream */
+    /* Bold accent palette */
+    --accent:    #e63946;  /* saturated red — primary, used for hooks & links */
+    --accent-2:  #1d3557;  /* deep navy — slot headers */
+    --accent-3:  #f4a900;  /* warm gold — secondary highlights */
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.masthead {
+    padding-bottom: 32px;
+    border-bottom: 4px solid var(--ink);
+    margin-bottom: 48px;
+  }
+  .brand {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .brand::after {
+    content: '.';
+    color: var(--accent);
+  }
+  .brand-tagline {
+    font-size: 16px;
+    color: var(--ink-mid);
+    margin-top: 14px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.4;
+    max-width: 560px;
+  }
+  .edition-date {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    margin-top: 18px;
+    font-weight: 600;
+  }
+  .edition-meta {
+    font-size: 15px;
+    color: var(--ink-mid);
+    margin-top: 4px;
+    font-weight: 400;
+  }
+
+  .slot { margin: 56px 0; }
+  .slot-title {
+    display: inline-block;
+    background: var(--accent-2);
+    color: #ffffff;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-weight: 700;
+    padding: 8px 16px;
+    margin-bottom: 28px;
+  }
+
+  .piece {
+    margin-bottom: 64px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .piece:last-child {
+    border-bottom: none;
+  }
+
+  .hook {
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--accent);
+    margin-bottom: 24px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .title {
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: var(--ink);
+  }
+  .byline {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin-bottom: 24px;
+    font-weight: 600;
+  }
+  .publication {
+    color: var(--accent-2);
+    font-weight: 700;
+  }
+  .sep {
+    color: var(--rule-soft);
+    margin: 0 8px;
+  }
+
+  .contextualisation {
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--ink-mid);
+    margin-bottom: 16px;
+  }
+
+  /* Show notes: neutral 2-3 sentence summary. Visually a step quieter
+     than the contextualisation — smaller, slightly muted — so a reader's
+     eye lands on the editorial framing first and the synopsis second. */
+  .show-notes {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    border-left: 2px solid var(--rule-soft);
+    padding-left: 14px;
+    margin: 12px 0 28px;
+  }
+
+  .audio {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+  audio::-webkit-media-controls-panel {
+    background-color: #f8f8f8;
+  }
+  .audio-meta {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  .audio-missing {
+    font-size: 13px;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 16px;
+  }
+
+  .source {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    margin-top: 16px;
+    font-weight: 700;
+  }
+  .source a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .source a:hover {
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  footer {
+    margin-top: 80px;
+    padding-top: 32px;
+    border-top: 4px solid var(--ink);
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  footer .tagline {
+    color: var(--ink-mid);
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    .brand { font-size: 44px; }
+    .title { font-size: 28px; }
+    .hook { font-size: 19px; }
+    .container { padding: 32px 18px 64px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead">
+      <div class="brand">Aarva</div>
+      <div class="brand-tagline">The world as your classroom, the finest journalism as your curriculum.</div>
+      <div class="edition-date">2026-11-29</div>
+      <div class="edition-meta">2 pieces · Crosscut · Sunday, 29 November 2026</div>
+    </header>
+
+    
+      <section class="slot slot-crosscut">
+        <h3 class="slot-title">Crosscut · writing against confinement</h3>
+        
+      <audio controls preload="metadata" class="audio">
+        <source src="https://srik-create.github.io/aarva/output/audio/2026-11-29/crosscut_0336.mp3" type="audio/mpeg" />
+        Your browser doesn't support the audio element.
+      </audio>
+      <div class="audio-meta">
+        <span>49 min</span>
+        <span class='sep'>·</span><span>narrated by Sulafat/Charon/Vindemiatrix</span>
+      </div>
+    
+        <p class='contextualisation'>A camera records a confrontation in the West Bank, and a violent arrest follows in seconds. Inside an Egyptian prison, years stretch out in the hidden labor of writing to survive. Two articles published this November capture the different clocks governing state suppression. In *The Paris Review Daily*, Jasper Nathaniel details the chaotic flashpoint of being detained for filming. Beside it, Sarah A. Rifky writes in *Mada Masr* about a prison memoir, shifting focus to the long aftermath of a sentence. Putting them together reveals the timeline of silencing a witness. Captivity moves from a sudden shout in the street to the endless quiet of a locked room, showing how someone fights to keep their mind intact.</p>
+        <article class='piece'>
+<p class='hook'>Writing earlier this month, Jasper Nathaniel brings a firsthand dispatch from a twenty-foot yellow steel gate blocking the only road into a West Bank village. Listen for the abrupt shift in the atmosphere on an October morning. A brief burst of relief when soldiers finally unlock the barrier shatters just forty-five minutes later. The account captures the exact moment authorities use violence and arrest to stop a journalist from filming.</p>
+<h2 class='title'>The Gatekeepers: Dispatch from an Israeli Jail</h2>
+<p class='byline'><span class='publication'>The Paris Review Daily</span><span class='sep'>·</span><span>Jasper Nathaniel</span></p>
+<p class='source'><a href='https://www.theparisreview.org/blog/2026/11/16/gatekeepers-israeli-detention-palestine-jasper-nathaniel/' target='_blank' rel='noopener'>Read at source →</a></p>
+</article>
+        <p class='hook'>Jasper Nathaniel leaves you standing at that yellow steel gate in the West Bank, right as the trap snaps shut. He captures the sudden, chaotic speed of state suppression—the exact minute a camera is forced down and an arrest begins. 
+
+Sarah A. Rifky, up next, picks up the timeline exactly where a dispatch like Nathaniel&#x27;s usually ends. She shifts the focus from the loud, frantic moment of capture to the long, quiet years that follow. Writing about Abdelrahman ElGendy’s six years in an Egyptian prison, Rifky looks at a completely different kind of resistance. If Nathaniel shows you the physical rush to document an injustice on a dirt road, Rifky points to the slow, deliberate labor of just remaining a distinct human being inside a concrete cell built to erase you. 
+
+Read together, the two pieces map the different speeds of confinement. The clash at the checkpoint is terrifying because it happens so fast. But Rifky shows how the real cruelty of incarceration is how agonizingly slow it is, and how writing, syllable by careful syllable, becomes the only way to survive it.</p>
+        <article class='piece'>
+
+<h2 class='title'>Remaining distinct: On Abdelrahman ElGendy’s Huna</h2>
+<p class='byline'><span class='publication'>Mada Masr</span><span class='sep'>·</span><span>Sarah A. Rifky</span></p>
+<p class='source'><a href='https://www.madamasr.com/en/2026/11/29/feature/culture/remaining-distinct-on-abdelrahman-elgendys-huna/' target='_blank' rel='noopener'>Read at source →</a></p>
+</article>
+        <p class='contextualisation'>What lingers is the sudden shift in how time moves. There is the loud, frantic violence of a camera being smashed and hands being tied in the West Bank. Then come the slow, silent years spent scratching words onto smuggled paper in an Egyptian cell. The urge to document doesn&#x27;t vanish when the heavy door locks. It just goes underground. The question left behind is a quiet one. When a government strips away every tool and every freedom, what does it actually cost a person to keep recording the truth in the dark?</p>
+      </section>
+    
+
+    <footer>
+      <span class="tagline">Written by humans. Narrated by AI.</span>
+      <span>v0.1</span>
+    </footer>
+  </div>
+</body>
+</html>
