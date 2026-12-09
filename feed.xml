@@ -31,7 +31,7 @@ This is journalism that delights, educates and expands our minds. Not the anxiet
 For more features and details, visit https://aarva.app/</itunes:summary>
     <language>en-us</language>
     <copyright>© 2026 Aarva</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 15:29:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:29:00 +0000</lastBuildDate>
     <generator>Aarva pipeline</generator>
     <itunes:type>episodic</itunes:type>
     <itunes:author>Aarva</itunes:author>
@@ -47,6 +47,120 @@ For more features and details, visit https://aarva.app/</itunes:summary>
     <podcast:guid>fa2737a9-c28a-5257-8dd1-98d73bf9adfa</podcast:guid>
     <podcast:locked owner="srikant.chakravarti@gmail.com">no</podcast:locked>
     <atom:link href="https://srik-create.github.io/aarva/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Crosscut: ai and authority</title>
+      <itunes:title>Crosscut: ai and authority</itunes:title>
+      <link>https://srik-create.github.io/aarva/web/crosscut-2026-12-09.html</link>
+      <description><![CDATA[When a new machine learns to do something that used to require a human mind, people tend to yell stop. The friction between artificial intelligence and public panic is loud, and two pieces published just last week offer completely different answers for who gets to hit the brakes. Writing in *Just Security*, Samir Karoum argues governments must step in immediately with formal rules to keep the technology secure. Over at *Astral Codex Ten*, Scott Alexander looks at the same public outrage and suggests developers should simply tune it out, keeping their hands on the keyboard until a law forces them to quit. Putting these two arguments together exposes a sharp divide over who really holds authority.<br/><br/><em>Samir Karoum leaves the reader looking at a runaway train. He points to autonomous agents hacking government websites and algorithms replacing workers, and concludes that only the state has the power to hit the brakes. For Karoum, AI is a national security threat that demands the same heavy-duty government oversight as nuclear weapons or aviation.
+
+Scott Alexander, up next, looks at the exact same friction between AI developers and the rest of the country. But he takes a completely different lesson from it. Where Karoum sees democratic control as the only way to keep society safe, Alexander looks at the public—specifically, the &quot;Real Americans&quot; who supposedly hate the tech industry—and decides their outrage is irrelevant. 
+
+Read alongside Karoum&#x27;s urgent call for regulation, Alexander&#x27;s piece feels like a deliberate shrug. He points out that the majority is usually wrong anyway, citing historical opposition to civil rights and women&#x27;s suffrage. So, he argues, developers should just ignore the noise and keep building. The interesting thing is how both writers agree that the tech industry is on a collision course with the general public. They just completely disagree on who should have the right of way.</em><br/><br/>What lingers is a sharp divide over permission. One argument demands a heavy steel gate dropped by the government. The other keeps a foot pressed hard on the gas pedal, refusing to lift until a judge forces a stop. The real friction comes down to speed, and who gets to decide how fast the future arrives. If builders only brake for formal laws, and lawmakers take years to write them, what happens to everyone standing in the gap while the rules catch up?<br/><br/>Sources:<br/><a href="https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ai-needs-accountability-architecture">Just Security: AI Needs an Accountability Architecture</a><br/><a href="https://www.astralcodexten.com/p/real-americans-on-ai">Astral Codex Ten: Real Americans On AI</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></description>
+      <content:encoded><![CDATA[When a new machine learns to do something that used to require a human mind, people tend to yell stop. The friction between artificial intelligence and public panic is loud, and two pieces published just last week offer completely different answers for who gets to hit the brakes. Writing in *Just Security*, Samir Karoum argues governments must step in immediately with formal rules to keep the technology secure. Over at *Astral Codex Ten*, Scott Alexander looks at the same public outrage and suggests developers should simply tune it out, keeping their hands on the keyboard until a law forces them to quit. Putting these two arguments together exposes a sharp divide over who really holds authority.<br/><br/><em>Samir Karoum leaves the reader looking at a runaway train. He points to autonomous agents hacking government websites and algorithms replacing workers, and concludes that only the state has the power to hit the brakes. For Karoum, AI is a national security threat that demands the same heavy-duty government oversight as nuclear weapons or aviation.
+
+Scott Alexander, up next, looks at the exact same friction between AI developers and the rest of the country. But he takes a completely different lesson from it. Where Karoum sees democratic control as the only way to keep society safe, Alexander looks at the public—specifically, the &quot;Real Americans&quot; who supposedly hate the tech industry—and decides their outrage is irrelevant. 
+
+Read alongside Karoum&#x27;s urgent call for regulation, Alexander&#x27;s piece feels like a deliberate shrug. He points out that the majority is usually wrong anyway, citing historical opposition to civil rights and women&#x27;s suffrage. So, he argues, developers should just ignore the noise and keep building. The interesting thing is how both writers agree that the tech industry is on a collision course with the general public. They just completely disagree on who should have the right of way.</em><br/><br/>What lingers is a sharp divide over permission. One argument demands a heavy steel gate dropped by the government. The other keeps a foot pressed hard on the gas pedal, refusing to lift until a judge forces a stop. The real friction comes down to speed, and who gets to decide how fast the future arrives. If builders only brake for formal laws, and lawmakers take years to write them, what happens to everyone standing in the gap while the rules catch up?<br/><br/>Sources:<br/><a href="https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ai-needs-accountability-architecture">Just Security: AI Needs an Accountability Architecture</a><br/><a href="https://www.astralcodexten.com/p/real-americans-on-ai">Astral Codex Ten: Real Americans On AI</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></content:encoded>
+      <itunes:summary>When a new machine learns to do something that used to require a human mind, people tend to yell stop. The friction between artificial intelligence and public panic is loud, and two pieces published just last week offer completely different answers for who gets to hit the brakes. Writing in *Just Security*, Samir Karoum argues governments must step in immediately with formal rules to keep the technology secure. Over at *Astral Codex Ten*, Scott Alexander looks at the same public outrage and suggests developers should simply tune it out, keeping their hands on the keyboard until a law forces them to quit. Putting these two arguments together exposes a sharp divide over who really holds authority.
+
+Samir Karoum leaves the reader looking at a runaway train. He points to autonomous agents hacking government websites and algorithms replacing workers, and concludes that only the state has the power to hit the brakes. For Karoum, AI is a national security threat that demands the same heavy-duty government oversight as nuclear weapons or aviation.
+
+Scott Alexander, up next, looks at the exact same friction between AI developers and the rest of the country. But he takes a completely different lesson from it. Where Karoum sees democratic control as the only way to keep society safe, Alexander looks at the public—specifically, the &quot;Real Americans&quot; who supposedly hate the tech industry—and decides their outrage is irrelevant. 
+
+Read alongside Karoum&#x27;s urgent call for regulation, Alexander&#x27;s piece feels like a deliberate shrug. He points out that the majority is usually wrong anyway, citing historical opposition to civil rights and women&#x27;s suffrage. So, he argues, developers should just ignore the noise and keep building. The interesting thing is how both writers agree that the tech industry is on a collision course with the general public. They just completely disagree on who should have the right of way.
+
+What lingers is a sharp divide over permission. One argument demands a heavy steel gate dropped by the government. The other keeps a foot pressed hard on the gas pedal, refusing to lift until a judge forces a stop. The real friction comes down to speed, and who gets to decide how fast the future arrives. If builders only brake for formal laws, and lawmakers take years to write them, what happens to everyone standing in the gap while the rules catch up?
+
+Sources:
+Just Security: AI Needs an Accountability Architecture
+Astral Codex Ten: Real Americans On AI
+
+For more features and details, visit aarva.app</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 11:26:58 +0000</pubDate>
+      <guid isPermaLink="false">aarva-crosscut-350</guid>
+      <enclosure url="https://audio.aarva.app/output/audio/2026-12-09/crosscut_0350.mp3" length="14655981" type="audio/mpeg"/>
+      <itunes:duration>30:32</itunes:duration>
+      <itunes:author>Aarva</itunes:author>
+      <itunes:subtitle>Crosscut · ai and authority</itunes:subtitle>
+      <itunes:image href="https://srik-create.github.io/aarva/cover.png"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The End of Reading Is Here</title>
+      <itunes:title>The End of Reading Is Here</itunes:title>
+      <link>https://www.theatlantic.com/magazine/2026/08/reading-crisis-postliterate-age/687618/?utm_source=feed</link>
+      <description><![CDATA[<em>When reading a book becomes as rare as stamp collecting, what happens to the way people think?</em><br/><br/>When people worry about screen time, they usually point to falling test scores or distracted teenagers. But in an essay published on 8 July 2026, The Atlantic pushes past the familiar complaints to name a much larger shift. The writer suggests that mass literacy was a historical blip, and reading is simply reverting to a niche hobby. Months later, this framework remains the sharpest way to understand the transition. The essay treats the death of the written word not as a moral failing, but as a physical rewiring of how people think and vote.<br/><br/>An analysis of America&#x27;s transition into a postliterate society, driven by short-form video and artificial intelligence. Drawing on cognitive science and media theory, the author outlines how the decline of long-form reading degrades attention spans and analytical thought. The argument frames this trend as a reversal of the historical shift from oral to literate cultures, showing how screens alter the human brain and democratic politics.<br/><br/>Read at source: <a href="https://www.theatlantic.com/magazine/2026/08/reading-crisis-postliterate-age/687618/?utm_source=feed">The Atlantic</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></description>
+      <content:encoded><![CDATA[<em>When reading a book becomes as rare as stamp collecting, what happens to the way people think?</em><br/><br/>When people worry about screen time, they usually point to falling test scores or distracted teenagers. But in an essay published on 8 July 2026, The Atlantic pushes past the familiar complaints to name a much larger shift. The writer suggests that mass literacy was a historical blip, and reading is simply reverting to a niche hobby. Months later, this framework remains the sharpest way to understand the transition. The essay treats the death of the written word not as a moral failing, but as a physical rewiring of how people think and vote.<br/><br/>An analysis of America&#x27;s transition into a postliterate society, driven by short-form video and artificial intelligence. Drawing on cognitive science and media theory, the author outlines how the decline of long-form reading degrades attention spans and analytical thought. The argument frames this trend as a reversal of the historical shift from oral to literate cultures, showing how screens alter the human brain and democratic politics.<br/><br/>Read at source: <a href="https://www.theatlantic.com/magazine/2026/08/reading-crisis-postliterate-age/687618/?utm_source=feed">The Atlantic</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></content:encoded>
+      <itunes:summary>When reading a book becomes as rare as stamp collecting, what happens to the way people think?
+
+When people worry about screen time, they usually point to falling test scores or distracted teenagers. But in an essay published on 8 July 2026, The Atlantic pushes past the familiar complaints to name a much larger shift. The writer suggests that mass literacy was a historical blip, and reading is simply reverting to a niche hobby. Months later, this framework remains the sharpest way to understand the transition. The essay treats the death of the written word not as a moral failing, but as a physical rewiring of how people think and vote.
+
+An analysis of America&#x27;s transition into a postliterate society, driven by short-form video and artificial intelligence. Drawing on cognitive science and media theory, the author outlines how the decline of long-form reading degrades attention spans and analytical thought. The argument frames this trend as a reversal of the historical shift from oral to literate cultures, showing how screens alter the human brain and democratic politics.
+
+Read at source: The Atlantic
+
+For more features and details, visit aarva.app</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 09:48:29 +0000</pubDate>
+      <guid isPermaLink="false">aarva-349-6821</guid>
+      <enclosure url="https://audio.aarva.app/output/audio/2026-12-09/article_6821.mp3" length="27205869" type="audio/mpeg"/>
+      <itunes:duration>56:41</itunes:duration>
+      <itunes:author>Rose Horowitch</itunes:author>
+      <itunes:subtitle>The Atlantic</itunes:subtitle>
+      <itunes:image href="https://srik-create.github.io/aarva/cover.png"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Valley of Forgetting</title>
+      <itunes:title>Valley of Forgetting</itunes:title>
+      <link>https://theamericanscholar.org/valley-of-forgetting/</link>
+      <description><![CDATA[<em>When a dam floods a valley, what happens to the history its people have already forgotten?</em><br/><br/>A newly built dam in El Salvador has drowned a valley holding a thousand years of human life. The rising water covers everything from an ancient Maya settlement to the battlegrounds of a civil war. Writing for the American Scholar on 7 December 2026, the author watches the reservoir swallow a place where local residents had already lost their connection to the past. The essay asks an unsettling question about physical evidence and memory. If a community forgets what happened on its own land, and then the ruins themselves are washed away, does that history still exist?<br/><br/>An account of the flooding of El Salvador’s Torola River valley to build a hydroelectric dam. Based on 15 years of reporting, it tracks the destruction of the region&#x27;s physical history, from ancient Maya hot springs and abandoned indigo workshops to 1980s civil war battlegrounds. Interviews with archaeologists and local farmers show how wartime displacement and modern construction combine to erase local memory.<br/><br/>Read at source: <a href="https://theamericanscholar.org/valley-of-forgetting/">American Scholar</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></description>
+      <content:encoded><![CDATA[<em>When a dam floods a valley, what happens to the history its people have already forgotten?</em><br/><br/>A newly built dam in El Salvador has drowned a valley holding a thousand years of human life. The rising water covers everything from an ancient Maya settlement to the battlegrounds of a civil war. Writing for the American Scholar on 7 December 2026, the author watches the reservoir swallow a place where local residents had already lost their connection to the past. The essay asks an unsettling question about physical evidence and memory. If a community forgets what happened on its own land, and then the ruins themselves are washed away, does that history still exist?<br/><br/>An account of the flooding of El Salvador’s Torola River valley to build a hydroelectric dam. Based on 15 years of reporting, it tracks the destruction of the region&#x27;s physical history, from ancient Maya hot springs and abandoned indigo workshops to 1980s civil war battlegrounds. Interviews with archaeologists and local farmers show how wartime displacement and modern construction combine to erase local memory.<br/><br/>Read at source: <a href="https://theamericanscholar.org/valley-of-forgetting/">American Scholar</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></content:encoded>
+      <itunes:summary>When a dam floods a valley, what happens to the history its people have already forgotten?
+
+A newly built dam in El Salvador has drowned a valley holding a thousand years of human life. The rising water covers everything from an ancient Maya settlement to the battlegrounds of a civil war. Writing for the American Scholar on 7 December 2026, the author watches the reservoir swallow a place where local residents had already lost their connection to the past. The essay asks an unsettling question about physical evidence and memory. If a community forgets what happened on its own land, and then the ruins themselves are washed away, does that history still exist?
+
+An account of the flooding of El Salvador’s Torola River valley to build a hydroelectric dam. Based on 15 years of reporting, it tracks the destruction of the region&#x27;s physical history, from ancient Maya hot springs and abandoned indigo workshops to 1980s civil war battlegrounds. Interviews with archaeologists and local farmers show how wartime displacement and modern construction combine to erase local memory.
+
+Read at source: American Scholar
+
+For more features and details, visit aarva.app</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 09:48:29 +0000</pubDate>
+      <guid isPermaLink="false">aarva-349-34361</guid>
+      <enclosure url="https://audio.aarva.app/output/audio/2026-12-09/article_34361.mp3" length="17951277" type="audio/mpeg"/>
+      <itunes:duration>37:24</itunes:duration>
+      <itunes:author>Roger Atwood</itunes:author>
+      <itunes:subtitle>American Scholar</itunes:subtitle>
+      <itunes:image href="https://srik-create.github.io/aarva/cover.png"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Why conspiracy theories thrive during uncertainty – and how social media turns suspicion into collective belief</title>
+      <itunes:title>Why conspiracy theories thrive during uncertainty – and how social media turns suspicion into collective belief</itunes:title>
+      <link>https://theconversation.com/why-conspiracy-theories-thrive-during-uncertainty-and-how-social-media-turns-suspicion-into-collective-belief-296920</link>
+      <description><![CDATA[<em>When the systems go down, why is a hidden plot easier to believe than a simple glitch?</em><br/><br/>When a string of server outages grounds flights and halts bank transfers, the human brain immediately looks for a villain. In this piece from 4 December 2026, an information science researcher asks what happens when that natural reflex meets modern social media. The essay moves past the comforting idea that conspiracy theories are just the product of irrational minds. It focuses instead on how a simple desire for answers gets caught in algorithmic traps, turning isolated suspicions into hardened collective identities.<br/><br/>An analysis of how conspiracy theories spread during crises, driven by the interaction of human psychology and social networks. Details how a natural desire for clear answers feeds into algorithms that reward engagement and repetition. Outlines how disconnected observations harden into shared identities that resist correction.<br/><br/>Read at source: <a href="https://theconversation.com/why-conspiracy-theories-thrive-during-uncertainty-and-how-social-media-turns-suspicion-into-collective-belief-296920">The Conversation</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></description>
+      <content:encoded><![CDATA[<em>When the systems go down, why is a hidden plot easier to believe than a simple glitch?</em><br/><br/>When a string of server outages grounds flights and halts bank transfers, the human brain immediately looks for a villain. In this piece from 4 December 2026, an information science researcher asks what happens when that natural reflex meets modern social media. The essay moves past the comforting idea that conspiracy theories are just the product of irrational minds. It focuses instead on how a simple desire for answers gets caught in algorithmic traps, turning isolated suspicions into hardened collective identities.<br/><br/>An analysis of how conspiracy theories spread during crises, driven by the interaction of human psychology and social networks. Details how a natural desire for clear answers feeds into algorithms that reward engagement and repetition. Outlines how disconnected observations harden into shared identities that resist correction.<br/><br/>Read at source: <a href="https://theconversation.com/why-conspiracy-theories-thrive-during-uncertainty-and-how-social-media-turns-suspicion-into-collective-belief-296920">The Conversation</a><br/><br/>For more features and details, visit <a href="https://aarva.app/">aarva.app</a>]]></content:encoded>
+      <itunes:summary>When the systems go down, why is a hidden plot easier to believe than a simple glitch?
+
+When a string of server outages grounds flights and halts bank transfers, the human brain immediately looks for a villain. In this piece from 4 December 2026, an information science researcher asks what happens when that natural reflex meets modern social media. The essay moves past the comforting idea that conspiracy theories are just the product of irrational minds. It focuses instead on how a simple desire for answers gets caught in algorithmic traps, turning isolated suspicions into hardened collective identities.
+
+An analysis of how conspiracy theories spread during crises, driven by the interaction of human psychology and social networks. Details how a natural desire for clear answers feeds into algorithms that reward engagement and repetition. Outlines how disconnected observations harden into shared identities that resist correction.
+
+Read at source: The Conversation
+
+For more features and details, visit aarva.app</itunes:summary>
+      <pubDate>Wed, 09 Dec 2026 09:48:29 +0000</pubDate>
+      <guid isPermaLink="false">aarva-349-34190</guid>
+      <enclosure url="https://audio.aarva.app/output/audio/2026-12-09/article_34190.mp3" length="4009005" type="audio/mpeg"/>
+      <itunes:duration>08:21</itunes:duration>
+      <itunes:author>Nitin Agarwal, Distinguished Professor of Information Science, University of Arkansas at Little Rock</itunes:author>
+      <itunes:subtitle>The Conversation</itunes:subtitle>
+      <itunes:image href="https://srik-create.github.io/aarva/cover.png"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Crosscut: modern american empire</title>
       <itunes:title>Crosscut: modern american empire</itunes:title>

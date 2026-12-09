@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aarva — Crosscut · Wednesday, 09 December 2026</title>
+<style>
+  :root {
+    --paper:     #f5efe0;  /* warm cream — has presence without competing */
+    --ink:       #0a0a0a;
+    --ink-mid:   #2a2a2a;
+    --ink-soft:  #4a4a4a;  /* one step lighter than mid; used for show-notes */
+    --muted:     #6b6b6b;
+    --rule:      #1a1a1a;
+    --rule-soft: #d8d2c4;  /* tinted rule colour to match the cream */
+    /* Bold accent palette */
+    --accent:    #e63946;  /* saturated red — primary, used for hooks & links */
+    --accent-2:  #1d3557;  /* deep navy — slot headers */
+    --accent-3:  #f4a900;  /* warm gold — secondary highlights */
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  header.masthead {
+    padding-bottom: 32px;
+    border-bottom: 4px solid var(--ink);
+    margin-bottom: 48px;
+  }
+  .brand {
+    font-size: 56px;
+    font-weight: 900;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .brand::after {
+    content: '.';
+    color: var(--accent);
+  }
+  .brand-tagline {
+    font-size: 16px;
+    color: var(--ink-mid);
+    margin-top: 14px;
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1.4;
+    max-width: 560px;
+  }
+  .edition-date {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--muted);
+    margin-top: 18px;
+    font-weight: 600;
+  }
+  .edition-meta {
+    font-size: 15px;
+    color: var(--ink-mid);
+    margin-top: 4px;
+    font-weight: 400;
+  }
+
+  .slot { margin: 56px 0; }
+  .slot-title {
+    display: inline-block;
+    background: var(--accent-2);
+    color: #ffffff;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-weight: 700;
+    padding: 8px 16px;
+    margin-bottom: 28px;
+  }
+
+  .piece {
+    margin-bottom: 64px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--rule-soft);
+  }
+  .piece:last-child {
+    border-bottom: none;
+  }
+
+  .hook {
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--accent);
+    margin-bottom: 24px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .title {
+    font-size: 34px;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    font-weight: 800;
+    margin-bottom: 14px;
+    color: var(--ink);
+  }
+  .byline {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin-bottom: 24px;
+    font-weight: 600;
+  }
+  .publication {
+    color: var(--accent-2);
+    font-weight: 700;
+  }
+  .sep {
+    color: var(--rule-soft);
+    margin: 0 8px;
+  }
+
+  .contextualisation {
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--ink-mid);
+    margin-bottom: 16px;
+  }
+
+  /* Show notes: neutral 2-3 sentence summary. Visually a step quieter
+     than the contextualisation — smaller, slightly muted — so a reader's
+     eye lands on the editorial framing first and the synopsis second. */
+  .show-notes {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    border-left: 2px solid var(--rule-soft);
+    padding-left: 14px;
+    margin: 12px 0 28px;
+  }
+
+  .audio {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+  audio::-webkit-media-controls-panel {
+    background-color: #f8f8f8;
+  }
+  .audio-meta {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 16px;
+    font-weight: 500;
+  }
+  .audio-missing {
+    font-size: 13px;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 16px;
+  }
+
+  .source {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    margin-top: 16px;
+    font-weight: 700;
+  }
+  .source a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 2px;
+  }
+  .source a:hover {
+    background: var(--accent);
+    color: var(--paper);
+  }
+
+  footer {
+    margin-top: 80px;
+    padding-top: 32px;
+    border-top: 4px solid var(--ink);
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 500;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  footer .tagline {
+    color: var(--ink-mid);
+    font-weight: 600;
+  }
+
+  @media (max-width: 600px) {
+    .brand { font-size: 44px; }
+    .title { font-size: 28px; }
+    .hook { font-size: 19px; }
+    .container { padding: 32px 18px 64px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="masthead">
+      <div class="brand">Aarva</div>
+      <div class="brand-tagline">The world as your classroom, the finest journalism as your curriculum.</div>
+      <div class="edition-date">2026-12-09</div>
+      <div class="edition-meta">2 pieces · Crosscut · Wednesday, 09 December 2026</div>
+    </header>
+
+    
+      <section class="slot slot-crosscut">
+        <h3 class="slot-title">Crosscut · ai and authority</h3>
+        
+      <audio controls preload="metadata" class="audio">
+        <source src="https://srik-create.github.io/aarva/output/audio/2026-12-09/crosscut_0350.mp3" type="audio/mpeg" />
+        Your browser doesn't support the audio element.
+      </audio>
+      <div class="audio-meta">
+        <span>31 min</span>
+        <span class='sep'>·</span><span>narrated by Sulafat/Charon/Vindemiatrix</span>
+      </div>
+    
+        <p class='contextualisation'>When a new machine learns to do something that used to require a human mind, people tend to yell stop. The friction between artificial intelligence and public panic is loud, and two pieces published just last week offer completely different answers for who gets to hit the brakes. Writing in *Just Security*, Samir Karoum argues governments must step in immediately with formal rules to keep the technology secure. Over at *Astral Codex Ten*, Scott Alexander looks at the same public outrage and suggests developers should simply tune it out, keeping their hands on the keyboard until a law forces them to quit. Putting these two arguments together exposes a sharp divide over who really holds authority.</p>
+        <article class='piece'>
+<p class='hook'>In an essay published last week, Samir Karoum points to autonomous agents already trying to hack government websites. He argues that artificial intelligence needs immediate, formal government regulation. Notice how he treats the technology not as a software issue, but as a direct threat to national sovereignty. What is worth listening for is his comparison to aviation and nuclear power—industries that only built proper oversight after decades of accidents.</p>
+<h2 class='title'>AI Needs an Accountability Architecture</h2>
+<p class='byline'><span class='publication'>Just Security</span><span class='sep'>·</span><span>Samir Karoum</span></p>
+<p class='source'><a href='https://www.justsecurity.org/160333/ai-needs-accountability-architecture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ai-needs-accountability-architecture' target='_blank' rel='noopener'>Read at source →</a></p>
+</article>
+        <p class='hook'>Samir Karoum leaves the reader looking at a runaway train. He points to autonomous agents hacking government websites and algorithms replacing workers, and concludes that only the state has the power to hit the brakes. For Karoum, AI is a national security threat that demands the same heavy-duty government oversight as nuclear weapons or aviation.
+
+Scott Alexander, up next, looks at the exact same friction between AI developers and the rest of the country. But he takes a completely different lesson from it. Where Karoum sees democratic control as the only way to keep society safe, Alexander looks at the public—specifically, the &quot;Real Americans&quot; who supposedly hate the tech industry—and decides their outrage is irrelevant. 
+
+Read alongside Karoum&#x27;s urgent call for regulation, Alexander&#x27;s piece feels like a deliberate shrug. He points out that the majority is usually wrong anyway, citing historical opposition to civil rights and women&#x27;s suffrage. So, he argues, developers should just ignore the noise and keep building. The interesting thing is how both writers agree that the tech industry is on a collision course with the general public. They just completely disagree on who should have the right of way.</p>
+        <article class='piece'>
+
+<h2 class='title'>Real Americans On AI</h2>
+<p class='byline'><span class='publication'>Astral Codex Ten</span><span class='sep'>·</span><span>Scott Alexander</span></p>
+<p class='source'><a href='https://www.astralcodexten.com/p/real-americans-on-ai' target='_blank' rel='noopener'>Read at source →</a></p>
+</article>
+        <p class='contextualisation'>What lingers is a sharp divide over permission. One argument demands a heavy steel gate dropped by the government. The other keeps a foot pressed hard on the gas pedal, refusing to lift until a judge forces a stop. The real friction comes down to speed, and who gets to decide how fast the future arrives. If builders only brake for formal laws, and lawmakers take years to write them, what happens to everyone standing in the gap while the rules catch up?</p>
+      </section>
+    
+
+    <footer>
+      <span class="tagline">Written by humans. Narrated by AI.</span>
+      <span>v0.1</span>
+    </footer>
+  </div>
+</body>
+</html>
